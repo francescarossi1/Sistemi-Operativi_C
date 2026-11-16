@@ -28,6 +28,13 @@ Sistemi-Operativi_C/
 │   ├── 📄 Lab05-es03-cercaCarFile-sigaction.c
 │   ├── 📄 Lab05-es03-cercaCarFile-signal.c
 │   └── 📄 Lab05-spiegazione.pdf
+├── 📁 Lab06/
+│   ├── 📄 controlla_esami.c
+│   ├── 📄 Lab06-es04-controlla_disponibilita.c
+│   ├── 📄 Lab06-es04-controlla_disponibilita_statitcarray.c
+│   ├── 📄 Lab06-es05-ricerca_file.c
+│   ├── 📄 libri_prestati.c
+│   └── 📄 visualizza_messaggio.c
 └── 📄 README.md
 ```
 <!-- TREE_END -->
