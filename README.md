@@ -17,6 +17,14 @@
 <!-- TREE_START -->
 ```text
 Sistemi-Operativi_C/
+├── 📁 .vscode/
+│   ├── 📄 c_cpp_properties.json
+│   ├── 📄 launch.json
+│   └── 📄 tasks.json
+├── 📁 esami/
+│   └── 📁 1/
+│       ├── 📄 2026-01-14-C.pdf
+│       └── 📄 prenotazioni_hotel.c
 ├── 📁 Lab04/
 │   ├── 📄 anteprima.c
 │   ├── 📄 cerca.c
