@@ -43,6 +43,10 @@ Sistemi-Operativi_C/
 │   ├── 📄 Lab06-es05-ricerca_file.c
 │   ├── 📄 libri_prestati.c
 │   └── 📄 visualizza_messaggio.c
+├── 📁 Lab11/
+│   ├── 📄 archivio_libri.c
+│   ├── 📄 conta_vm.c
+│   └── 📄 trova_transazioni.c
 └── 📄 README.md
 ```
 <!-- TREE_END -->
