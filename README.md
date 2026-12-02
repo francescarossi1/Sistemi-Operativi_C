@@ -22,9 +22,15 @@ Sistemi-Operativi_C/
 │   ├── 📄 launch.json
 │   └── 📄 tasks.json
 ├── 📁 esami/
-│   └── 📁 1/
-│       ├── 📄 2026-01-14-C.pdf
-│       └── 📄 prenotazioni_hotel.c
+│   ├── 📁 1/
+│   │   ├── 📄 2026-01-14-C.pdf
+│   │   └── 📄 prenotazioni_hotel.c
+│   └── 📁 2/
+│       ├── 📁 dati/
+│       │   └── 📄 20210419.txt
+│       ├── 📄 2021-04-26-C.pdf
+│       ├── 📄 test_eseguiti
+│       └── 📄 test_eseguiti.c
 ├── 📁 Lab04/
 │   ├── 📄 anteprima.c
 │   ├── 📄 cerca.c
