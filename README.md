@@ -25,12 +25,19 @@ Sistemi-Operativi_C/
 │   ├── 📁 1/
 │   │   ├── 📄 2026-01-14-C.pdf
 │   │   └── 📄 prenotazioni_hotel.c
-│   └── 📁 2/
-│       ├── 📁 dati/
-│       │   └── 📄 20210419.txt
-│       ├── 📄 2021-04-26-C.pdf
-│       ├── 📄 test_eseguiti
-│       └── 📄 test_eseguiti.c
+│   ├── 📁 2/
+│   │   ├── 📁 dati/
+│   │   │   └── 📄 20210419.txt
+│   │   ├── 📄 2021-04-26-C.pdf
+│   │   ├── 📄 test_eseguiti
+│   │   └── 📄 test_eseguiti.c
+│   └── 📁 3/
+│       ├── 📁 2026/
+│       │   └── 📄 0310.log
+│       ├── 📄 2026-04-09-C.pdf
+│       ├── 📄 analizza_presenze
+│       ├── 📄 analizza_presenze.c
+│       └── 📄 ultime_presenze.txt
 ├── 📁 Lab04/
 │   ├── 📄 anteprima.c
 │   ├── 📄 cerca.c
