@@ -64,6 +64,12 @@ Sistemi-Operativi_C/
 │   ├── 📄 archivio_libri.c
 │   ├── 📄 conta_vm.c
 │   └── 📄 trova_transazioni.c
+├── 📁 Tutorato/
+│   ├── 📁 2026/
+│   │   ├── 📄 0708.spt
+│   │   └── 📄 0915.spt
+│   ├── 📄 spettatori
+│   └── 📄 spettatori.c
 └── 📄 README.md
 ```
 <!-- TREE_END -->
