@@ -24,7 +24,6 @@ int main(int argc, char **argv)
     int pid1, pid2;
     int p0p1[2], p2p0[2];
     int nread;
-    struct stat st;
 
     // 1. Controllo numero argomenti
     if (argc != 3)
