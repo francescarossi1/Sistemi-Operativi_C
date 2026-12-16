@@ -38,10 +38,26 @@ Sistemi-Operativi_C/
 │   │   ├── 📄 analizza_presenze
 │   │   ├── 📄 analizza_presenze.c
 │   │   └── 📄 ultime_presenze.txt
-│   └── 📁 4/
-│       ├── 📄 2021-07-09-C.pdf
-│       ├── 📄 trova_spettacoli
-│       └── 📄 trova_spettacoli.c
+│   ├── 📁 4/
+│   │   ├── 📄 2021-07-09-C.pdf
+│   │   ├── 📄 trova_spettacoli
+│   │   └── 📄 trova_spettacoli.c
+│   ├── 📁 5/
+│   │   ├── 📁 2026/
+│   │   │   └── 📄 0618.log
+│   │   ├── 📄 2026-06-18-C.pdf
+│   │   ├── 📄 analizza_chiamate
+│   │   └── 📄 analizza_chiamate.c
+│   ├── 📁 6/
+│   │   ├── 📁 2021/
+│   │   │   └── 📄 20210419.txt
+│   │   ├── 📄 2021-04-26-C.pdf
+│   │   ├── 📄 test_eseguiti
+│   │   └── 📄 test_eseguiti.c
+│   └── 📁 7/
+│       ├── 📄 2021-06-18-C.pdf
+│       ├── 📄 trova_biglietti
+│       └── 📄 trova_biglietti.c
 ├── 📁 Lab04/
 │   ├── 📄 anteprima.c
 │   ├── 📄 cerca.c
