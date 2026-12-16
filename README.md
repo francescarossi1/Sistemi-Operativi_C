@@ -54,10 +54,15 @@ Sistemi-Operativi_C/
 │   │   ├── 📄 2021-04-26-C.pdf
 │   │   ├── 📄 test_eseguiti
 │   │   └── 📄 test_eseguiti.c
-│   └── 📁 7/
-│       ├── 📄 2021-06-18-C.pdf
-│       ├── 📄 trova_biglietti
-│       └── 📄 trova_biglietti.c
+│   ├── 📁 7/
+│   │   ├── 📄 2021-06-18-C.pdf
+│   │   ├── 📄 trova_biglietti
+│   │   └── 📄 trova_biglietti.c
+│   └── 📁 8/
+│       ├── 📄 2021-07-09-C.pdf
+│       ├── 📄 Scala.txt
+│       ├── 📄 trova_spettacoli
+│       └── 📄 trova_spettacoli.c
 ├── 📁 Lab04/
 │   ├── 📄 anteprima.c
 │   ├── 📄 cerca.c
